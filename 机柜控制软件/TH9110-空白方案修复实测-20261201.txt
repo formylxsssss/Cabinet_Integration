@@ -1,0 +1,243 @@
+→ *IDN?
+← Tonghui,TH9110,Ver 1.43
+IDENTIFY ('TH9110', 'Ver 1.43')
+SECOND_SESSION_REJECTED 无法打开 TH9110 USB VISA 资源。
+VI_ERROR_RSRC_LOCKED (-1073807345): Specified type of lock cannot be obtained, or specified operation cannot be performed, because the resource is locked.
+仪器被其它窗口或程序占用，请关闭其它机柜控制和 VISA 工具后重试。
+→ FUNC:MODE?
+← 0
+→ FUNC:MODE?
+← 0
+→ FUNC:SOUR:STEP 1:AC:VOLT?
+← 0
+→ FUNC:SOUR:STEP 1:AC:UPPC?
+← 0.500
+→ FUNC:SOUR:STEP 1:AC:LOWC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:TTIM?
+← 3.0
+→ FUNC:SOUR:STEP 1:AC:RTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:FTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:ARC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:FREQ?
+← 50
+已读取 STEP 1 · 交流耐压 ACW
+→ FUNC:SOUR:STEP 2:AC:VOLT?
+← ERROR5
+→ SYST:MEA:TRGMODE?
+← 0
+→ SYST:MEA:TRGDLY?
+← 0.0
+→ SYST:MEA:MEAMODE?
+← 0
+→ SYST:MEA:RPTCNT?
+← 0
+→ SYST:MEA:RPTINT?
+← 0.3
+→ SYST:MEA:AFTERFAIL?
+← 0
+→ SYST:MEA:PASSHOLD?
+← 0.5
+→ SYST:MEA:STEPHOLD?
+← 0.2
+→ SYST:MEA:HARDAGC?
+← 1
+→ SYST:MEA:SOFTAGC?
+← 0
+→ SYST:MEA:AUTORANGE?
+← 0
+→ SYST:MEA:GFI?
+← 1
+→ SYST:MEA:BOXNUM?
+← ERROR2
+本设备未提供外接扫描盒个数查询，保留仪器当前设置。
+→ SYST:ENV:KEYVOL?
+← 1
+→ SYST:ENV:BEEPVOL?
+← 3
+→ SYST:ENV:PASSVOL?
+← 1
+→ SYST:ENV:FAILVOL?
+← 1
+→ SYST:ENV:LANG?
+← 0
+→ SYST:ENV:KEYLOCK?
+← 0
+→ SYST:ENV:BRI?
+← 5
+ACTUAL_READBACK {'format': 'td-th9110-program', 'version': 1, 'steps': [{'kind': 'AC', 'values': {'VOLT': 0.0, 'UPPC': 0.5, 'LOWC': 0.0, 'TTIM': 3.0, 'RTIM': 0.0, 'FTIM': 0.0, 'ARC': 0.0, 'FREQ': 50.0}}]}
+写入前方案备份：C:\Users\admin\AppData\Local\td-cabinet\th9110-backups\TH9110_20261201_084158_922038.json
+PRE_TEST_BACKUP C:\Users\admin\AppData\Local\td-cabinet\th9110-backups\TH9110_20261201_084158_922038.json
+→ FUNC:MODE?
+← 0
+→ FUNC:SOUR:STEP 1:AC:VOLT?
+← 0
+→ FUNC:SOUR:STEP 1:AC:UPPC?
+← 0.500
+→ FUNC:SOUR:STEP 1:AC:LOWC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:TTIM?
+← 3.0
+→ FUNC:SOUR:STEP 1:AC:RTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:FTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:ARC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:FREQ?
+← 50
+已读取 STEP 1 · 交流耐压 ACW
+→ FUNC:SOUR:STEP 2:AC:VOLT?
+← ERROR5
+写入前方案备份：C:\Users\admin\AppData\Local\td-cabinet\th9110-backups\TH9110_20261201_084159_048855.json
+→ *STOP
+→ DISP:PAGE SETUP
+→ DISP:PAGE?
+← SETUP
+→ FUNC:SOUR:STEP 1:NEW
+→ FUNC:MODE?
+← 0
+→ FUNC:SOUR:STEP 1:AC:VOLT?
+← 0
+→ FUNC:SOUR:STEP 1:AC:UPPC?
+← 0.500
+→ FUNC:SOUR:STEP 1:AC:LOWC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:TTIM?
+← 3.0
+→ FUNC:SOUR:STEP 1:AC:RTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:FTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:ARC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:FREQ?
+← 50
+已读取 STEP 1 · 交流耐压 ACW
+→ FUNC:SOUR:STEP 2:AC:VOLT?
+← ERROR5
+→ FUNC:SOUR:STEP 1:AC:VOLT?
+← 0
+→ FUNC:SOUR:STEP 1:AC:VOLT 50
+→ FUNC:SOUR:STEP 1:AC:VOLT?
+← 50
+→ FUNC:SOUR:STEP 1:AC:LOWC 0
+→ FUNC:SOUR:STEP 1:AC:LOWC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:UPPC .001
+→ FUNC:SOUR:STEP 1:AC:UPPC?
+← 0.500
+RESTORING_ORIGINAL_PROGRAM C:\Users\admin\AppData\Local\td-cabinet\th9110-backups\TH9110_20261201_082935_314648.json
+→ FUNC:MODE?
+← 0
+→ FUNC:SOUR:STEP 1:AC:VOLT?
+← 50
+→ FUNC:SOUR:STEP 1:AC:UPPC?
+← 0.500
+→ FUNC:SOUR:STEP 1:AC:LOWC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:TTIM?
+← 3.0
+→ FUNC:SOUR:STEP 1:AC:RTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:FTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:ARC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:FREQ?
+← 50
+已读取 STEP 1 · 交流耐压 ACW
+→ FUNC:SOUR:STEP 2:AC:VOLT?
+← ERROR5
+→ FUNC:MODE?
+← 0
+→ FUNC:SOUR:STEP 1:AC:VOLT?
+← 50
+→ FUNC:SOUR:STEP 1:AC:UPPC?
+← 0.500
+→ FUNC:SOUR:STEP 1:AC:LOWC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:TTIM?
+← 3.0
+→ FUNC:SOUR:STEP 1:AC:RTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:FTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:ARC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:FREQ?
+← 50
+已读取 STEP 1 · 交流耐压 ACW
+→ FUNC:SOUR:STEP 2:AC:VOLT?
+← ERROR5
+写入前方案备份：C:\Users\admin\AppData\Local\td-cabinet\th9110-backups\TH9110_20261201_084159_762163.json
+→ *STOP
+→ DISP:PAGE SETUP
+→ DISP:PAGE?
+← SETUP
+→ FUNC:SOUR:STEP 1:NEW
+→ FUNC:MODE?
+← 0
+→ FUNC:SOUR:STEP 1:AC:VOLT?
+← 0
+→ FUNC:SOUR:STEP 1:AC:UPPC?
+← 0.500
+→ FUNC:SOUR:STEP 1:AC:LOWC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:TTIM?
+← 3.0
+→ FUNC:SOUR:STEP 1:AC:RTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:FTIM?
+← 0.0
+→ FUNC:SOUR:STEP 1:AC:ARC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:FREQ?
+← 50
+已读取 STEP 1 · 交流耐压 ACW
+→ FUNC:SOUR:STEP 2:AC:VOLT?
+← ERROR5
+→ FUNC:SOUR:STEP 1:AC:VOLT?
+← 0
+→ FUNC:SOUR:STEP 1:AC:VOLT 50
+→ FUNC:SOUR:STEP 1:AC:VOLT?
+← 50
+→ FUNC:SOUR:STEP 1:AC:LOWC 0
+→ FUNC:SOUR:STEP 1:AC:LOWC?
+← 0.000
+→ FUNC:SOUR:STEP 1:AC:UPPC .001
+→ FUNC:SOUR:STEP 1:AC:UPPC?
+← 0.500
+
+Traceback (most recent call last):
+  File "<string>", line 38, in <module>
+    current=p.apply_program(desired,read['program'])
+  File "C:\Users\admin\Desktop\机柜集成\机柜控制软件\instrument_control\th9110_program.py", line 380, in apply_program
+    self.write_step(number, step, current_kind=fresh.steps[number - 1].kind)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\机柜集成\机柜控制软件\instrument_control\th9110_program.py", line 343, in write_step
+    self.driver.verify(prefix + "UPPC", ".001" if step.kind == "AC" else ".0001")
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\机柜集成\机柜控制软件\instrument_control\th9110.py", line 170, in verify
+    raise CommunicationError(f"TH9110 参数回读不一致：{command}，请求 {expected}，返回 {reply}")
+instrument_control.visa_usb.CommunicationError: TH9110 参数回读不一致：FUNC:SOUR:STEP 1:AC:UPPC，请求 .001，返回 0.500
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 62, in <module>
+    restored=p.apply_program(original,current)
+  File "C:\Users\admin\Desktop\机柜集成\机柜控制软件\instrument_control\th9110_program.py", line 380, in apply_program
+    self.write_step(number, step, current_kind=fresh.steps[number - 1].kind)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\机柜集成\机柜控制软件\instrument_control\th9110_program.py", line 343, in write_step
+    self.driver.verify(prefix + "UPPC", ".001" if step.kind == "AC" else ".0001")
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\机柜集成\机柜控制软件\instrument_control\th9110.py", line 170, in verify
+    raise CommunicationError(f"TH9110 参数回读不一致：{command}，请求 {expected}，返回 {reply}")
+instrument_control.visa_usb.CommunicationError: TH9110 参数回读不一致：FUNC:SOUR:STEP 1:AC:UPPC，请求 .001，返回 0.500
+
+Exit: 1

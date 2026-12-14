@@ -1,0 +1,20 @@
+BLOCKED apply before takeover: 请先点击「接管控制」启用外部控制。
+BLOCKED enable before takeover: 请先点击「接管控制」启用外部控制。
+BLOCKED takeover without operator confirmation: 接管前请在本体确认 POWER OFF、输出关闭；接管后面板按键会锁定。
+→ USARTON
+串口原始应答：b'\r\n//****************************//\r\n//****************************//\r\n0007   \r\nUSARTON\r\n//****************************//\r\n//****************************//\r\n\r\nSET DONE!\r\n\r\nSET EMU AND PDU TH...\r\n'
+← SET DONE!
+→ ATA,IMP,17,GAIN,0000;
+串口原始应答：b'\r\n//****************************//\r\n//****************************//\r\n0021   \r\nATA,IMP,17,GAIN,0000;\r\n//****************************//\r\n//****************************//\r\n\r\nIMP :   17\r\nEMU :   45     4.5A\r\nPDU :   75     7.5A\r\n_____________________________________________________\r\nEMU SETTING\r\nPlease Wait....\r\n....\r\n....\r\n....\r\n....\r\nPRCU SETTING\r\nPlease Wait....\r\n....\r\n....\r\n....\r\n....\r\n-----------\r\nS1:1-1-1\r\nS2:1-1-0\r\n-----------\r\nSET DONE!\r\n'
+← SET DONE!
+BLOCKED unapplied gain enable: 输入参数与最后确认设置不一致，请先应用档位与幅度，再启用输出。
+BLOCKED unapplied range gain: 工作模式、频段或电压档位已有修改，请先应用完整档位设置。
+CHECKS (('POWER OFF 自动读取', '手册无查询指令，无法自动确认'), ('接管前面板确认', '已人工确认 POWER OFF'), ('仪器接管应答', '已通过（SET DONE!）'), ('档位初始化与参数', '已完成（仪器成功应答）'), ('输出状态依据', '接管前面板确认'), ('异常检查', '未记录到异常'))
+重新打开原串口，仅恢复面板控制，不发送输出或参数指令。
+→ USARTOFF
+串口原始应答：b'\r\n//****************************//\r\n//****************************//\r\n0008   \r\nUSARTOFF\r\n//****************************//\r\n//****************************//\r\n\r\nSET DONE!\r\n***************************************************************\r\n**************************USER   MODE**************************\r\n***************************************************************\r\n'
+← SET DONE!
+TEST: simulated poisoned-session recovery reopened COM8 and received local-control acknowledgement
+BLOCKED apply after local: 请先点击「接管控制」启用外部控制。
+REAL TX ONLY ['USARTON', 'ATA,IMP,17,GAIN,0000;', 'USARTOFF']
+COM8 released; no output ON sent.

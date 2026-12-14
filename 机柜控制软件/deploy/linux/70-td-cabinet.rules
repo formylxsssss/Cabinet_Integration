@@ -1,0 +1,8 @@
+# Only the known instrument models and common USB serial adapters; no world-writable devices.
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="1ab1", ATTR{idProduct}=="0641", GROUP="td-instruments", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="1ab1", ATTR{idProduct}=="0610", GROUP="td-instruments", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", GROUP="td-instruments", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", GROUP="td-instruments", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="067b", ATTRS{idProduct}=="2303", GROUP="td-instruments", MODE="0660", TAG+="uaccess"
+# TH9110 native USB VID/PID is not documented in the supplied manual.
+# Add only its verified VID/PID after checking lsusb; do not grant access to every USB device.

@@ -1,0 +1,93 @@
+[
+  {
+    "channel": 1,
+    "state": {
+      "wave": "SIN",
+      "frequency": "1.300000E+04",
+      "amplitude": "1.000000E+00",
+      "offset": "0.000000E+00",
+      "phase": "0.000000E+00",
+      "load": "10000",
+      "unit": "VPP",
+      "enabled": false,
+      "shape_percent": null,
+      "pulse_width": null,
+      "mode": "CW",
+      "burst_cycles": null,
+      "burst_period": null,
+      "burst_source": null
+    },
+    "report": {
+      "settings": {
+        "mode": "连续",
+        "band": "低频 40 Hz～20 kHz",
+        "voltage": 150,
+        "gain": "100"
+      },
+      "checked_at": 346349.4444322,
+      "input_vpp": 1.0,
+      "input_rms": 0.35355339059327373,
+      "voltage_gain": 150.0,
+      "output_vpp": 150.0,
+      "output_rms": 53.03300858899106,
+      "monitor_vpp": 1.5,
+      "monitor_rms": 0.5303300858899106,
+      "burst_seconds": null,
+      "period": null,
+      "duty": null,
+      "blockers": [],
+      "notes": [
+        "信号发生器当前输出关闭；以下为开启后的配置理想值，非当前实测值。",
+        "Vrms 指发射段内有效值，不是含停顿的整周期平均。1 Vrms 是满幅参考，不是已核实的绝对损坏阈值。"
+      ]
+    }
+  },
+  {
+    "channel": 2,
+    "state": {
+      "wave": "SIN",
+      "frequency": "1.000000E+03",
+      "amplitude": "5.000000E+00",
+      "offset": "0.000000E+00",
+      "phase": "0.000000E+00",
+      "load": "INF",
+      "unit": "VPP",
+      "enabled": false,
+      "shape_percent": null,
+      "pulse_width": null,
+      "mode": "CW",
+      "burst_cycles": null,
+      "burst_period": null,
+      "burst_source": null
+    },
+    "report": {
+      "settings": {
+        "mode": "连续",
+        "band": "低频 40 Hz～20 kHz",
+        "voltage": 150,
+        "gain": "100"
+      },
+      "checked_at": 346349.463971,
+      "input_vpp": 5.0,
+      "input_rms": 1.7677669529663687,
+      "voltage_gain": 150.0,
+      "output_vpp": 750.0,
+      "output_rms": 265.1650429449553,
+      "monitor_vpp": 7.5,
+      "monitor_rms": 2.651650429449553,
+      "burst_seconds": null,
+      "period": null,
+      "duty": null,
+      "blockers": [
+        "信号发生器负载显示必须为 10000 Ω，与功放输入匹配；否则回读幅度不代表此端接下的输入。",
+        "输入 1.76777 Vrms 超过 1 Vrms 满幅参考，可能过驱动。",
+        "输入峰值超过正弦满幅参考 ±1.414 V，不能保证不削顶。",
+        "理想输出有效值超过所选电压档位；该数值只是线性外推，不能当作实际可输出值。"
+      ],
+      "notes": [
+        "信号发生器当前输出关闭；以下为开启后的配置理想值，非当前实测值。",
+        "Vrms 指发射段内有效值，不是含停顿的整周期平均。1 Vrms 是满幅参考，不是已核实的绝对损坏阈值。"
+      ]
+    }
+  }
+]

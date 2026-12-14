@@ -1,0 +1,24 @@
+→ USARTOFF
+串口原始应答：b'\r\n//****************************//\r\n//****************************//\r\n0008   \r\nUSARTOFF\r\n//****************************//\r\n//****************************//\r\n\r\nSET DONE!\r\n***************************************************************\r\n**************************USER   MODE**************************\r\n***************************************************************\r\n'
+← SET DONE!
+TEST: prior remote mode released
+→ USARTON
+串口原始应答：b'\r\n//****************************//\r\n//****************************//\r\n0007   \r\nUSARTON\r\n//****************************//\r\n//****************************//\r\n\r\nSET DONE!\r\n\r\nSET EMU AND PDU TH...\r\n'
+← SET DONE!
+TEST: takeover confirmed after operator POWER OFF confirmation
+→ ATA,IMP,17,GAIN,0000;
+串口原始应答：b'\r\n//****************************//\r\n//****************************//\r\n0021   \r\nATA,IMP,17,GAIN,0000;\r\n//****************************//\r\n//****************************//\r\n\r\nIMP :   17\r\nEMU :   45     4.5A\r\nPDU :   75     7.5A\r\n_____________________________________________________\r\nEMU SETTING\r\nPlease Wait....\r\n....\r\n....\r\n....\r\n....\r\nPRCU SETTING\r\nPlease Wait....\r\n....\r\n....\r\n....\r\n....\r\n-----------\r\nS1:1-1-1\r\nS2:1-1-0\r\n-----------\r\nSET DONE!\r\n'
+← SET DONE!
+TEST: apply 106 Vrms / pulse / low band / 0% acknowledged in 3.266 seconds
+→ ATA,GAIN,0000;
+串口原始应答：b'\r\n//****************************//\r\n//****************************//\r\n0014   \r\nATA,GAIN,0000;\r\n//****************************//\r\n//****************************//\r\n\r\nIMP :   17\r\nEMU :   45     4.5A\r\nPDU :   75     7.5A\r\nSET DONE!\r\n'
+← SET DONE!
+TEST: independent 0% gain command acknowledged
+输出已处于最后确认的目标状态，未重复发送开关指令。
+TEST: already-off operation skipped; no repeated OFF command sent
+TEST: settings cache: AmplifierSettings(mode='脉冲', band='低频 40 Hz～20 kHz', voltage=106, gain='0')
+→ USARTOFF
+串口原始应答：b'\r\n//****************************//\r\n//****************************//\r\n0008   \r\nUSARTOFF\r\n//****************************//\r\n//****************************//\r\n\r\nSET DONE!\r\n***************************************************************\r\n**************************USER   MODE**************************\r\n***************************************************************\r\n'
+← SET DONE!
+TEST: returned to panel control successfully
+COM8 released. No OUTPUT ON command was sent.

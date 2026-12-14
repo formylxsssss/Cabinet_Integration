@@ -1,0 +1,31 @@
+机柜控制 r6 · TH9110 USB 只读通信验证
+日期：2026-11-30
+平台：Windows 10 / NI-VISA / Python 3.13；Python 3.8 完成模拟回归。
+
+枚举结果：
+USB0::0x0471::0x2827::N46B250104::INSTR
+Windows 名称：USB Test and Measurement Device (IVI)，状态 OK。
+当前仅枚举到 COM1，先前 COM9 不在当前端口列表。
+当时运行进程入口仍为根目录旧版机柜控制.exe。
+
+现象：旧 THVisa.read_byte 使用 read_bytes(1)，用户日志在 *IDN? 后报
+VI_ERROR_INP_PROT_VIOL (-1073807305)。
+
+独立验证：以独占访问打开实际 USB 资源，发送 *IDN? 加 LF，
+用 read_raw(size=4096) 得到 b'Tonghui,TH9110,Ver 1.43\n'。
+
+修改：用 read_raw(size=65536) 接收 USB 消息；将消息放入本地字节队列，
+再交给通用 LF 解析器。USB 不再逐字节请求。查询接收有较长等待和总时限，
+结果轮询仍为短等待；传输协议错误后不重发命令、不继续复用失步会话。
+
+修改后实机验证（三次独立新建 / 关闭 THVisa 会话）：
+第 1 次：*IDN? -> Tonghui,TH9110,Ver 1.43
+           FUNC:MODE? -> 0
+           FETC:AUTO? -> ON
+第 2 次：*IDN? -> Tonghui,TH9110,Ver 1.43
+第 3 次：*IDN? -> Tonghui,TH9110,Ver 1.43
+所有测试结束均关闭各自连接。
+
+仅发送以上型号和设置查询；未运行 driver.initialize()，未写参数，
+未发送 *STOP、FUNC:START 或 FETC?，未启动高压。
+尚未实测：USBCDC、麒麟 USB、设置写入、整套方案启动、结果流及高压 / 放电 / 互锁。
